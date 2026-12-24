@@ -11,4 +11,11 @@ venv/
 .env
 
 # Large datasets
-data/cleaned/
+# data/cleaned/
+
+# Database files
+*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
